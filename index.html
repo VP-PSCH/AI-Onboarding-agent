@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Guided Onboarding for First-Time Canva Users</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div class="progress-bar"><div class="progress-fill"></div></div>
+
+<!-- Navigation -->
+<nav class="slide-nav">
+    <button class="nav-btn prev-btn" aria-label="Previous slide">&#8592;</button>
+    <span class="slide-counter">1/7</span>
+    <button class="nav-btn next-btn" aria-label="Next slide">&#8594;</button>
+</nav>
+
+<!-- ============ SLIDE 1: TITLE ============ -->
+<section class="slide slide-1 active" data-slide="1">
+    <div class="geo-shapes">
+        <div class="geo geo-1"></div>
+        <div class="geo geo-2"></div>
+        <div class="geo geo-3"></div>
+    </div>
+    <div class="slide-content title-slide">
+        <div class="canva-logo-wrap"><svg class="canva-logo" viewBox="0 0 508 508" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" clip-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2"><g transform="matrix(.26718 0 0 .26718 0 0)"><circle cx="950" cy="950" r="950" fill="#7d2ae7"/><circle cx="950" cy="950" r="950" fill="url(#r1)"/><circle cx="950" cy="950" r="950" fill="url(#r2)"/><circle cx="950" cy="950" r="950" fill="url(#r3)"/><circle cx="950" cy="950" r="950" fill="url(#r4)"/></g><path d="M446.744 276.845c-.665 0-1.271.43-1.584 1.33-4.011 11.446-9.43 18.254-13.891 18.254-2.563 0-3.6-2.856-3.6-7.336 0-11.21 6.71-34.982 10.095-45.82.392-1.312.646-2.485.646-3.483 0-3.15-1.722-4.696-5.987-4.696-4.598 0-9.547 1.8-14.36 10.233-1.663-7.435-6.691-10.683-13.715-10.683-8.12 0-15.965 5.224-22.421 13.696-6.456 8.471-14.048 11.25-19.76 9.88 4.108-10.057 5.634-17.57 5.634-23.145 0-8.746-4.324-14.028-11.308-14.028-10.624 0-16.747 10.134-16.747 20.797 0 8.237 3.736 16.708 11.954 20.817-6.887 15.573-16.943 29.66-20.758 29.66-4.93 0-6.379-24.123-6.105-41.38.176-9.9.998-10.408.998-13.401 0-1.722-1.115-2.896-5.595-2.896-10.448 0-13.676 8.844-14.165 18.998a50.052 50.052 0 01-1.8 11.406c-4.363 15.573-13.363 27.39-19.232 27.39-2.72 0-3.463-2.72-3.463-6.28 0-11.21 6.28-25.219 6.28-37.173 0-8.784-3.854-14.34-11.112-14.34-8.55 0-19.858 10.173-30.56 29.229 3.521-14.595 4.97-28.721-5.459-28.721a14.115 14.115 0 00-6.476 1.683 3.689 3.689 0 00-2.113 3.56c.998 15.535-12.521 55.329-25.336 55.329-2.328 0-3.463-2.524-3.463-6.593 0-11.23 6.691-34.943 10.056-45.801.43-1.409.666-2.622.666-3.678 0-2.974-1.84-4.5-6.007-4.5-4.578 0-9.547 1.741-14.34 10.174-1.683-7.435-6.711-10.683-13.735-10.683-11.523 0-24.397 12.19-30.051 28.076-7.572 21.208-22.832 41.692-43.375 41.692-18.645 0-28.486-15.515-28.486-40.03 0-35.392 25.982-64.308 45.253-64.308 9.215 0 13.617 5.869 13.617 14.869 0 10.897-6.085 15.964-6.085 20.112 0 1.272 1.057 2.524 3.15 2.524 8.374 0 18.234-9.841 18.234-23.262 0-13.422-10.897-23.243-30.168-23.243-31.851 0-63.898 32.047-63.898 73.113 0 32.673 16.121 52.374 44 52.374 19.017 0 35.628-14.79 44.588-32.047 1.018 14.302 7.513 21.776 17.413 21.776 8.804 0 15.925-5.243 21.364-14.458 2.094 9.645 7.65 14.36 14.87 14.36 8.275 0 15.201-5.243 21.794-14.986-.097 7.65 1.644 14.85 8.276 14.85 3.13 0 6.867-.725 7.533-3.464 6.984-28.877 24.24-52.453 29.523-52.453 1.565 0 1.995 1.507 1.995 3.287 0 7.846-5.537 23.928-5.537 34.2 0 11.092 4.716 18.43 14.459 18.43 10.8 0 21.775-13.227 29.092-32.556 2.29 18.058 7.24 32.633 14.987 32.633 9.508 0 26.392-20.014 36.625-41.203 4.01.509 10.036.372 15.827-3.717-2.465 6.241-3.912 13.07-3.912 19.897 0 19.663 9.39 25.18 17.47 25.18 8.785 0 15.907-5.243 21.365-14.458 1.8 8.315 6.398 14.34 14.85 14.34 13.225 0 24.71-13.519 24.71-24.612 0-2.934-1.252-4.715-2.72-4.715zm-274.51 18.547c-5.342 0-7.435-5.38-7.435-13.401 0-13.93 9.528-37.193 19.604-37.193 4.402 0 6.065 5.185 6.065 11.524 0 14.145-9.059 39.07-18.235 39.07zm182.948-41.574c-3.189-3.796-4.343-8.961-4.343-13.559 0-5.673 2.074-10.467 4.558-10.467 2.485 0 3.248 2.446 3.248 5.85 0 5.693-2.035 14.008-3.463 18.176zm41.418 41.574c-5.34 0-7.434-6.182-7.434-13.401 0-13.441 9.528-37.193 19.682-37.193 4.402 0 5.967 5.146 5.967 11.524 0 14.145-8.902 39.07-18.215 39.07z" fill="#fff" fill-rule="nonzero"/><defs><radialGradient id="r1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="scale(1469.491) rotate(-49.416 1.37 .302)"><stop offset="0" stop-color="#6420ff"/><stop offset="1" stop-color="#6420ff" stop-opacity="0"/></radialGradient><radialGradient id="r2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(54.703 42.717 594.194) scale(1657.122)"><stop offset="0" stop-color="#00c4cc"/><stop offset="1" stop-color="#00c4cc" stop-opacity="0"/></radialGradient><radialGradient id="r3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1023 -1030 473.711 470.491 367 1684)"><stop offset="0" stop-color="#6420ff"/><stop offset="1" stop-color="#6420ff" stop-opacity="0"/></radialGradient><radialGradient id="r4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(595.999 1372 -2298.41 998.431 777 256)"><stop offset="0" stop-color="#00c4cc" stop-opacity=".73"/><stop offset="0" stop-color="#00c4cc"/><stop offset="1" stop-color="#00c4cc" stop-opacity="0"/></radialGradient></defs></svg></div>
+        <h1 class="reveal-up d1">AI-Guided Onboarding</h1>
+        <h2 class="subtitle reveal-up d2">for First-Time Users</h2>
+        <p class="tagline reveal-up d3">An AI guide that helps you create your first design, step by step.<br>Design starts here — AI shows you how.</p>
+        <div class="cta-row reveal-up d4">
+            <button class="btn-primary" onclick="go(2)">See the Problem &#8594;</button>
+        </div>
+        <div class="hero-visual reveal-up d5">
+            <div class="mock-chat-preview">
+                <div class="ai-avatar" style="width:28px;height:28px;font-size:0.75rem;flex-shrink:0;"><span>&#128075;</span></div>
+                <span>Hi! I'm CreateMate, your Onboarding Agent. What would you like to create?</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 2: THE PROBLEM ============ -->
+<section class="slide slide-2" data-slide="2">
+    <div class="slide-content">
+        <span class="section-badge reveal-up d1">The Problem</span>
+        <h2 class="reveal-up d2">New users can be overwhelmed</h2>
+        <p class="slide-description reveal-up d3">Canva's powerful feature set creates friction for first-time users who don't know where to start.</p>
+        <div class="stats-grid reveal-up d4">
+            <div class="stat-card">
+                <div class="stat-number" style="color: var(--purple)">40%</div>
+                <div class="stat-label">of new users don't complete their first design</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" style="color: var(--blue)">72%</div>
+                <div class="stat-label">report feeling overwhelmed by the interface on first visit</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" style="color: var(--teal)">15+</div>
+                <div class="stat-label">features visible on first load — too many choices</div>
+            </div>
+        </div>
+        <div class="pain-points reveal-up d5">
+            <div class="pain-point">
+                <span class="pain-icon">&#128566;</span>
+                <span>"Where do I even start?"</span>
+            </div>
+            <div class="pain-point">
+                <span class="pain-icon">&#128534;</span>
+                <span>"There are too many options."</span>
+            </div>
+            <div class="pain-point">
+                <span class="pain-icon">&#128553;</span>
+                <span>"I am a little overwhelmed."</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 3: PROBLEM FRAMING — TOO MANY TEMPLATES ============ -->
+<section class="slide slide-3" data-slide="3">
+    <div class="slide-content">
+        <span class="section-badge reveal-up d1">Problem Framing</span>
+        <h2 class="reveal-up d2">Too Many Templates, Not Enough Direction</h2>
+        <p class="slide-description reveal-up d3">Canva offers thousands of beautiful templates — but for a first-time user, abundance becomes paralysis.</p>
+        <div class="template-wall reveal-up d4">
+            <div class="twall-grid">
+                <div class="twall-card tc-instagram"><span class="tc-icon">&#128247;</span><span class="tc-label">Instagram Post</span></div>
+                <div class="twall-card tc-presentation"><span class="tc-icon">&#128202;</span><span class="tc-label">Presentation</span></div>
+                <div class="twall-card tc-flyer"><span class="tc-icon">&#128196;</span><span class="tc-label">Flyer</span></div>
+                <div class="twall-card tc-resume"><span class="tc-icon">&#128221;</span><span class="tc-label">Resume</span></div>
+                <div class="twall-card tc-logo"><span class="tc-icon">&#127912;</span><span class="tc-label">Logo</span></div>
+                <div class="twall-card tc-poster"><span class="tc-icon">&#127748;</span><span class="tc-label">Poster</span></div>
+                <div class="twall-card tc-video"><span class="tc-icon">&#127909;</span><span class="tc-label">Video</span></div>
+                <div class="twall-card tc-story"><span class="tc-icon">&#128241;</span><span class="tc-label">Story</span></div>
+                <div class="twall-card tc-card"><span class="tc-icon">&#127881;</span><span class="tc-label">Invitation</span></div>
+                <div class="twall-card tc-facebook"><span class="tc-icon">&#128172;</span><span class="tc-label">Facebook Post</span></div>
+                <div class="twall-card tc-infographic"><span class="tc-icon">&#128200;</span><span class="tc-label">Infographic</span></div>
+                <div class="twall-card tc-doc"><span class="tc-icon">&#128195;</span><span class="tc-label">Document</span></div>
+            </div>
+            <div class="twall-overlay">
+                <div class="twall-question">Which one do I pick?</div>
+            </div>
+        </div>
+        <div class="framing-points reveal-up d5">
+            <div class="framing-point">
+                <div class="framing-number" style="color: var(--purple);">1</div>
+                <div class="framing-text">
+                    <strong>Choice overload</strong>
+                    <span>Users shown 50+ templates scroll endlessly without committing — the "Netflix problem" of design.</span>
+                </div>
+            </div>
+            <div class="framing-point">
+                <div class="framing-number" style="color: var(--blue);">2</div>
+                <div class="framing-text">
+                    <strong>No context matching</strong>
+                    <span>Templates aren't surfaced based on what the user actually needs — just what's trending.</span>
+                </div>
+            </div>
+            <div class="framing-point">
+                <div class="framing-number" style="color: var(--teal);">3</div>
+                <div class="framing-text">
+                    <strong>Blank canvas anxiety</strong>
+                    <span>Even after picking a template, users don't know what to change first — so they abandon.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 4: THE SOLUTION ============ -->
+<section class="slide slide-4" data-slide="4">
+    <div class="slide-content">
+        <span class="section-badge reveal-up d1">The Solution</span>
+        <h2 class="reveal-up d2">AI-Guided Progressive Onboarding</h2>
+        <p class="slide-description reveal-up d3">A conversational AI assistant that walks new users through their first design — revealing features only when needed.</p>
+        <div class="solution-grid reveal-up d4">
+            <div class="solution-card">
+                <div class="solution-icon">&#128172;</div>
+                <h3>Conversational</h3>
+                <p>Natural chat interface that feels like a friend helping, not a tutorial to endure.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-icon">&#127912;</div>
+                <h3>Progressive Reveal</h3>
+                <p>Features light up only when relevant — reducing visual noise by up to 60%.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-icon">&#9889;</div>
+                <h3>Context-Aware</h3>
+                <p>AI adapts guidance based on what the user wants to create.</p>
+            </div>
+            <div class="solution-card">
+                <div class="solution-icon">&#127942;</div>
+                <h3>Goal-Oriented</h3>
+                <p>Every step moves toward a completed design — building confidence through momentum.</p>
+            </div>
+        </div>
+        <div class="cta-row reveal-up d5">
+            <button class="btn-primary" onclick="go(5)">Try the Prototype &#8594;</button>
+            <p class="prototype-hint">Please note that this is an early draft and not yet fully functional. It's intended to give you an initial idea of the direction and concept.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 5: INTERACTIVE PROTOTYPE ============ -->
+<section class="slide slide-5 prototype-slide" data-slide="5">
+    <div class="prototype-wrapper">
+        <!-- Step Progress -->
+        <div class="step-progress">
+            <div class="step-dot active" data-step="0"></div>
+            <div class="step-dot" data-step="1"></div>
+            <div class="step-dot" data-step="2"></div>
+            <div class="step-dot" data-step="3"></div>
+            <div class="step-dot" data-step="4"></div>
+            <div class="step-dot" data-step="5"></div>
+            <span class="step-label">Step 1 of 6</span>
+        </div>
+
+        <!-- Mock Editor -->
+        <div class="mock-editor">
+            <!-- Left Toolbar -->
+            <div class="editor-toolbar" id="editorToolbar">
+                <div class="toolbar-item" data-tool="templates" id="toolTemplates">
+                    <span class="tool-icon">&#128196;</span>
+                    <span class="tool-label">Templates</span>
+                </div>
+                <div class="toolbar-item" data-tool="elements" id="toolElements">
+                    <span class="tool-icon">&#9733;</span>
+                    <span class="tool-label">Elements</span>
+                </div>
+                <div class="toolbar-item" data-tool="text" id="toolText">
+                    <span class="tool-icon">T</span>
+                    <span class="tool-label">Text</span>
+                </div>
+                <div class="toolbar-item" data-tool="uploads" id="toolUploads">
+                    <span class="tool-icon">&#8679;</span>
+                    <span class="tool-label">Uploads</span>
+                </div>
+                <div class="toolbar-item" data-tool="brand" id="toolBrand">
+                    <span class="tool-icon">&#127912;</span>
+                    <span class="tool-label">Brand</span>
+                </div>
+            </div>
+
+            <!-- Canvas Area -->
+            <div class="editor-canvas" id="editorCanvas">
+                <div class="canvas-placeholder" id="canvasPlaceholder">
+                    <div class="placeholder-icon">&#43;</div>
+                    <p>Your design will appear here</p>
+                </div>
+                <!-- Template Preview (hidden initially) -->
+                <div class="canvas-template" id="canvasTemplate" style="display:none;">
+                    <div class="template-preview">
+                        <div class="tpl-header-bar"></div>
+                        <div class="tpl-image" id="tplImage">
+                            <img src="images/balloons.jpg" alt="Birthday balloons">
+                        </div>
+                        <div class="tpl-title" id="tplTitle">Happy Birthday!</div>
+                        <div class="tpl-subtitle" id="tplSubtitle">Wishing you the best day ever</div>
+                        <div class="tpl-cta" id="tplCta">You're Invited</div>
+                        <div class="tpl-brand-bar" id="tplBrandBar">
+                            <div class="tpl-logo-circle"></div>
+                            <span>Your Name</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Properties Panel -->
+            <div class="editor-properties" id="editorProperties">
+                <div class="prop-section" id="propDesign">
+                    <div class="prop-title">Design</div>
+                    <div class="prop-item">Size: Birthday Card</div>
+                    <div class="prop-item">1400 × 1000 px</div>
+                </div>
+                <div class="prop-section" id="propText" style="display:none;">
+                    <div class="prop-title">Text</div>
+                    <div class="prop-item">Font: DM Sans</div>
+                    <div class="prop-item">Size: 48px</div>
+                    <div class="prop-item">Weight: Bold</div>
+                </div>
+                <div class="prop-section" id="propImage" style="display:none;">
+                    <div class="prop-title">Image</div>
+                    <div class="prop-item">Filters</div>
+                    <div class="prop-item">Adjust</div>
+                    <div class="prop-item">Crop</div>
+                </div>
+                <div class="prop-section" id="propBrand" style="display:none;">
+                    <div class="prop-title">Brand Kit</div>
+                    <div class="brand-colors">
+                        <div class="brand-swatch" style="background:#7D2AE7;"></div>
+                        <div class="brand-swatch" style="background:#3969E7;"></div>
+                        <div class="brand-swatch" style="background:#01C3CC;"></div>
+                    </div>
+                    <div class="prop-item">Font: DM Sans</div>
+                </div>
+                <div class="prop-section" id="propExport" style="display:none;">
+                    <div class="prop-title">Export</div>
+                    <div class="export-options">
+                        <div class="export-opt">&#128190; PNG</div>
+                        <div class="export-opt">&#128196; PDF</div>
+                        <div class="export-opt">&#128279; Share Link</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spotlight Overlay -->
+        <div class="spotlight-overlay" id="spotlightOverlay"></div>
+
+        <!-- AI Chat Bubble -->
+        <div class="ai-chat" id="aiChat">
+            <div class="ai-chat-header">
+                <div class="ai-avatar">
+                    <span>&#128075;</span>
+                </div>
+                <span class="ai-name">CreateMate <span class="ai-name-sub">your Onboarding Agent</span></span>
+                <div class="ai-status">Online</div>
+            </div>
+            <div class="ai-chat-body" id="aiChatBody">
+                <!-- Messages injected by JS -->
+            </div>
+            <div class="ai-chat-actions" id="aiChatActions">
+                <!-- Action buttons injected by JS -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 6: KEY BENEFITS ============ -->
+<section class="slide slide-6" data-slide="6">
+    <div class="slide-content">
+        <span class="section-badge reveal-up d1">Key Benefits</span>
+        <h2 class="reveal-up d2">Why AI-Guided Onboarding Works</h2>
+        <div class="benefits-grid reveal-up d3">
+            <div class="benefit-card">
+                <div class="benefit-icon" style="background: var(--purple);">&#9201;</div>
+                <h3>Faster First Design</h3>
+                <p>Guided Onboarding flows reduce time to first value by up to 9.7x — from over a day to under 7 minutes.</p>
+                <div class="benefit-stat">Up to 9.7x faster</div>
+                <div class="benefit-source">Appcues / Blip Case Study</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon" style="background: var(--blue);">&#128200;</div>
+                <h3>Higher Activation</h3>
+                <p>Personalised Onboarding flows increase activation rates by 30–50%, with first-week retention up 20%.</p>
+                <div class="benefit-stat">+30–50% activation</div>
+                <div class="benefit-source">Agile Growth Labs 2025, ProfitWell / Appcues</div>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon" style="background: var(--teal);">&#127775;</div>
+                <h3>Lower Support Load</h3>
+                <p>AI-assisted Onboarding deflects 25–45% of support tickets in the first year.</p>
+                <div class="benefit-stat">-25–45% tickets</div>
+                <div class="benefit-source">Zendesk, Flowjam 2025</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 7: METRICS & IMPACT ============ -->
+<section class="slide slide-7" data-slide="7">
+    <div class="slide-content">
+        <span class="section-badge reveal-up d1">Metrics &amp; Impact</span>
+        <h2 class="reveal-up d2">Projected Improvements</h2>
+        <p class="slide-description reveal-up d3">Comparing standard Onboarding vs. AI-guided Onboarding based on published industry benchmarks.</p>
+        <div class="metrics-comparison reveal-up d4">
+            <div class="metric-row">
+                <div class="metric-label">User activation rate</div>
+                <div class="metric-bars">
+                    <div class="metric-bar current">
+                        <div class="bar-fill" style="width:36%;">36%</div>
+                        <span class="bar-label">Standard</span>
+                    </div>
+                    <div class="metric-bar projected">
+                        <div class="bar-fill" style="width:45%;">45%</div>
+                        <span class="bar-label">With AI</span>
+                    </div>
+                </div>
+            </div>
+            <div class="metric-row">
+                <div class="metric-label">Time to first value</div>
+                <div class="metric-bars">
+                    <div class="metric-bar current">
+                        <div class="bar-fill" style="width:75%;">~15 min</div>
+                        <span class="bar-label">Standard</span>
+                    </div>
+                    <div class="metric-bar projected">
+                        <div class="bar-fill" style="width:35%;">~7 min</div>
+                        <span class="bar-label">With AI</span>
+                    </div>
+                </div>
+            </div>
+            <div class="metric-row">
+                <div class="metric-label">30-day user retention</div>
+                <div class="metric-bars">
+                    <div class="metric-bar current">
+                        <div class="bar-fill" style="width:39%;">39%</div>
+                        <span class="bar-label">Standard</span>
+                    </div>
+                    <div class="metric-bar projected">
+                        <div class="bar-fill" style="width:55%;">55%</div>
+                        <span class="bar-label">With AI</span>
+                    </div>
+                </div>
+            </div>
+            <div class="metric-row">
+                <div class="metric-label">Core feature adoption</div>
+                <div class="metric-bars">
+                    <div class="metric-bar current">
+                        <div class="bar-fill" style="width:49%;">24.5%</div>
+                        <span class="bar-label">Standard</span>
+                    </div>
+                    <div class="metric-bar projected">
+                        <div class="bar-fill" style="width:66%;">33%</div>
+                        <span class="bar-label">With AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="metrics-sources reveal-up d5">
+            Sources: Userpilot 2024, Pendo 2025, Amplitude, Appcues, Product Fruits
+        </div>
+    </div>
+</section>
+
+<!-- ============ SLIDE 8: CLOSING ============ -->
+<section class="slide slide-8" data-slide="8">
+    <div class="geo-shapes">
+        <div class="geo geo-1"></div>
+        <div class="geo geo-2"></div>
+    </div>
+    <div class="slide-content closing-slide">
+        <span class="section-badge reveal-up d1">Let's Build This</span>
+        <h2 class="reveal-up d2">The future of Onboarding is conversational.</h2>
+        <p class="slide-description reveal-up d3">AI-guided Onboarding can turn overwhelmed first-time visitors into confident, returning creators.</p>
+        <div class="personal-quote reveal-up d4">
+            <div class="quote-photo">
+                <img src="me copy.jpg" alt="Vanessa Pesch">
+            </div>
+            <div class="quote-text">
+                <blockquote>"Every new user deserves a guide — not a manual. AI makes that scalable."</blockquote>
+                <div class="quote-author">Vanessa Pesch</div>
+                <div class="quote-role">Creative Manager</div>
+            </div>
+        </div>
+        <div class="closing-cta reveal-up d5">
+            <p class="contact-line">Let's discuss how to bring this to life.</p>
+            <button class="btn-primary" onclick="go(5)">&#8592; Replay Prototype</button>
+        </div>
+    </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
